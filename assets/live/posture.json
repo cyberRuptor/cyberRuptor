@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-01T21:57Z",
+  "scanned_at": "2026-12-03T03:06Z",
   "tools": {
     "trivy": "0.76.1",
     "gitleaks": "8.30.1",
