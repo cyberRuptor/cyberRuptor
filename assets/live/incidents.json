@@ -9,6 +9,13 @@
       "retries": 1,
       "closed_at": "2026-11-25T13:33:19Z",
       "healed_by": "retry"
+    },
+    {
+      "workflow": "Provenance",
+      "opened_at": "2026-12-11T09:13:44Z",
+      "issue": 4,
+      "run_id": "48752044577",
+      "retries": 1
     }
   ]
 }
