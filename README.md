@@ -185,7 +185,7 @@
 <p>
 <a href="mailto:goyalnikhil743@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg"><img src="./assets/contact-email-light.svg" width="32.6%" alt="Email — goyalnikhil743@gmail.com"></picture></a>
 <a href="https://linkedin.com/in/cyberRuptor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg"><img src="./assets/contact-linkedin-light.svg" width="32.6%" alt="LinkedIn — /in/cyberRuptor"></picture></a>
-<a href="https://cyberruptor.medium.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-medium-dark.svg"><img src="./assets/contact-medium-light.svg" width="32.6%" alt="Medium — @cyberRuptor"></picture></a>
+<a href="https://medium.com/@cyberRuptor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-medium-dark.svg"><img src="./assets/contact-medium-light.svg" width="32.6%" alt="Medium — @cyberRuptor"></picture></a>
 </p>
 <p>
 <a href="https://dev.to/cyberruptor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-devto-dark.svg"><img src="./assets/contact-devto-light.svg" width="32.6%" alt="Dev.to — /cyberruptor"></picture></a>
